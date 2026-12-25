@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="150" viewBox="0 0 432 150"><style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:'SFMono-Regular',Consolas,monospace}
+@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:scale(1)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes drop{from{opacity:0;transform:translateY(-26px)}to{opacity:1;transform:translateY(0)}}
+@keyframes flip{from{opacity:0;transform:rotateX(90deg)}to{opacity:1;transform:rotateX(0)}}
+.sq{transform-origin:center;transform-box:fill-box;animation:pop .4s both}
+.fd{animation:fade .6s both} .dr{animation:drop .5s both} .fl{transform-origin:center;transform-box:fill-box;animation:flip .6s both}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect width="432" height="150" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="26" y="22" width="10" height="10" rx="2" fill="#e5484d"/><text x="44" y="32" font-size="12" letter-spacing="3" fill="#8b949e">PROJECT</text>
+<g class="fd" style="animation-delay:.3s"><text x="26" y="66" font-size="19" font-weight="bold" fill="#58a6ff">retail-sales-data-analysis</text>
+<text x="26" y="96" font-size="15" fill="#e6edf3">541,909 transactions · Python & Pandas</text>
+<rect x="26" y="116" width="12" height="12" rx="6" fill="#e5484d"/><text x="46" y="127" font-size="14" fill="#8b949e">Python</text></g></svg>
