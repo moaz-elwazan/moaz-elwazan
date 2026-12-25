@@ -1,26 +1,26 @@
-# Hi, I'm Moaz Mohamed EL-Wazan
+<p align="center"><img src="./hero.svg" alt="Moaz Mohamed EL-Wazan" width="900"/></p>
 
-**Data Science Student | AI & Data Analytics**
+<p align="center">
+  <a href="https://moaz-elwazan.pages.dev"><b>Portfolio</b></a> ·
+  <a href="https://www.linkedin.com/in/moaz-el-wazan-244825458"><b>LinkedIn</b></a> ·
+  <a href="mailto:moaz.elwazan.ds@gmail.com"><b>Email</b></a>
+</p>
 
-Second-year Data Science student at Helwan University of Technology, building practical Artificial Intelligence, data analytics and smart-system projects.
+Second-year **Data Science** student at **Helwan University of Technology**, building practical Artificial Intelligence, data analytics and smart-system projects.
 
+<p align="center"><img src="./projects.svg" alt="Featured Projects" width="900"/></p>
 
-- Portfolio: https://moaz-elwazan.pages.dev
-- LinkedIn: https://www.linkedin.com/in/moaz-el-wazan-244825458
-- Email: moaz.elwazan.ds@gmail.com
-- Cairo, Egypt
-
-## Featured Projects
-
-- **Smart Wi-Fi Attendance System** - attendance for 341 students with activation codes, device binding, dashboards, reports and an AI assistant. https://hitu-attendance.pages.dev
-- **Gym Management System** - 18 tables and 222 records. https://gym-elwazan.pages.dev
-- **Artificial Intelligence Exam Platform** - 176 questions with lifelines and a solved PDF. https://artificial-intelligence-exam.pages.dev
-- **Retail Sales Data Analysis** - 541,909 transactions cleaned and analysed with Python and Pandas. https://retail-eda-dashboard.pages.dev
-- **Medical Imaging Analysis Platform** - five specialties with automatic routing and focus maps.
-- **Tech Path Expert System** - 54 IF-THEN rules and 15 career profiles. https://tech-path-expert.pages.dev
-- **Wazanista** - world-countries chatbot. https://world-countries-chatbot.pages.dev
-- **Warehouse Robot Path Planning** - BFS, DFS, UCS, Greedy and A* compared. https://warehouse-robot-pathfinder.pages.dev
+- **Smart Wi-Fi Attendance System** — 341 students, activation codes, device binding, dashboards, reports and an AI assistant. [Live](https://hitu-attendance.pages.dev)
+- **Gym Management System** — 18 tables, 222 records, reports. [Live](https://gym-elwazan.pages.dev)
+- **Artificial Intelligence Exam Platform** — 176 questions, lifelines, progress tracking, solved PDF. [Live](https://artificial-intelligence-exam.pages.dev)
+- **Retail Sales Data Analysis** — 541,909 transactions with Python and Pandas. [Live](https://retail-eda-dashboard.pages.dev) · [Code](https://github.com/moaz-elwazan/retail-sales-data-analysis)
+- **Medical Imaging Analysis Platform** — five specialties, automatic routing, focus maps.
+- **Tech Path Expert System** — 54 IF-THEN rules, 25 questions, 15 career profiles. [Live](https://tech-path-expert.pages.dev)
+- **Wazanista** — world-countries chatbot. [Live](https://world-countries-chatbot.pages.dev)
+- **Warehouse Robot Path Planning** — BFS, DFS, UCS, Greedy and A*. [Live](https://warehouse-robot-pathfinder.pages.dev) · [Code](https://github.com/moaz-elwazan/warehouse-robot-path-planning)
 
 ## Tools
 
-Python, SQL, Pandas, Data Visualization, Machine Learning, Deep Learning, JavaScript, Cloudflare, Supabase
+Python · SQL · Pandas · Data Visualization · Machine Learning · Deep Learning · JavaScript · Cloudflare · Supabase
+
+📍 Cairo, Egypt
