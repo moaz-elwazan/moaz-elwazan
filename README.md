@@ -1,4 +1,4 @@
-<p align="center"><img src="./hero-elwazan2.svg" alt="EL-Wazan" width="900"/></p>
+<p align="center"><img src="./hero-elwazan3.svg" alt="EL-Wazan" width="880"/></p>
 
 <p align="center">
   <a href="https://moaz-elwazan.pages.dev"><b>Portfolio</b></a> ·
@@ -10,7 +10,7 @@ Second-year **Data Science** student at **Helwan University of Technology**, bui
 
 <p align="center"><img src="./stack.svg" alt="Stack" width="880"/></p>
 
-<p align="center"><img src="./projects.svg" alt="Featured Projects" width="900"/></p>
+<p align="center"><img src="./projects.svg" alt="Featured Projects" width="880"/></p>
 
 - **Smart Wi-Fi Attendance System** — 341 students, activation codes, device binding, dashboards, reports and an AI assistant. [Live](https://hitu-attendance.pages.dev)
 - **Gym Management System** — 18 tables, 222 records, reports. [Live](https://gym-elwazan.pages.dev)
