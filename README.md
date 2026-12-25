@@ -1,4 +1,4 @@
-<p align="center"><img src="./hero-elwazan3.svg" alt="EL-Wazan" width="880"/></p>
+<p align="center"><img src="./hero-elwazan4.svg" alt="EL-Wazan" width="880"/></p>
 
 <p align="center">
   <a href="https://moaz-elwazan.pages.dev"><b>Portfolio</b></a> ·
