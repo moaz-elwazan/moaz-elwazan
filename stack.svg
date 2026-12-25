@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196"><style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:'SFMono-Regular',Consolas,monospace}
+@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:scale(1)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes drop{from{opacity:0;transform:translateY(-26px)}to{opacity:1;transform:translateY(0)}}
+@keyframes flip{from{opacity:0;transform:rotateX(90deg)}to{opacity:1;transform:rotateX(0)}}
+.sq{transform-origin:center;transform-box:fill-box;animation:pop .4s both}
+.fd{animation:fade .6s both} .dr{animation:drop .5s both} .fl{transform-origin:center;transform-box:fill-box;animation:flip .6s both}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect width="880" height="196" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="26" y="22" width="10" height="10" rx="2" fill="#e5484d"/><text x="44" y="32" font-size="12" letter-spacing="3" fill="#8b949e">STACK</text>
+<g class="fl" style="animation-delay:0.30s"><rect x="26" y="56" width="196" height="110" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="44" y="76" width="52" height="52" rx="10" fill="#3776ab"/><text x="70" y="110" text-anchor="middle" font-size="20" font-weight="bold" fill="#fff">Py</text>
+<text x="44" y="152" font-size="18" fill="#e6edf3">Python</text></g><g class="fl" style="animation-delay:0.65s"><rect x="238" y="56" width="196" height="110" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="256" y="76" width="52" height="52" rx="10" fill="#e38c00"/><text x="282" y="110" text-anchor="middle" font-size="20" font-weight="bold" fill="#fff">SQL</text>
+<text x="256" y="152" font-size="18" fill="#e6edf3">SQL</text></g><g class="fl" style="animation-delay:1.00s"><rect x="450" y="56" width="196" height="110" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="468" y="76" width="52" height="52" rx="10" fill="#150458"/><text x="494" y="110" text-anchor="middle" font-size="20" font-weight="bold" fill="#fff">Pd</text>
+<text x="468" y="152" font-size="18" fill="#e6edf3">Pandas</text></g><g class="fl" style="animation-delay:1.35s"><rect x="662" y="56" width="196" height="110" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="680" y="76" width="52" height="52" rx="10" fill="#f7df1e"/><text x="706" y="110" text-anchor="middle" font-size="20" font-weight="bold" fill="#fff">JS</text>
+<text x="680" y="152" font-size="18" fill="#e6edf3">JavaScript</text></g></svg>
